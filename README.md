@@ -81,18 +81,18 @@ Full-stack shopping platform built using Django and modern web technologies.
 
 ✅ Contribute to Open Source
 
-🎯 Secure a Top Software Engineering Role
-<div align="left">
-  <a href="https://leetcode.com">
-    <img src="https://jacoblin.cool" alt="ayush1raj's LeetCode Stats" />
-  </a>
-  <br/><br/>
-  <a href="https://leetcode.com">
-    <img src="https://leetcode.com" alt="50 Days Badge" width="90" />
-  </a>
-</div>
+📊 Live LeetCode Statistics
 
----
+<p align="center">
+  <a href="https://leetcode.com/u/ayush1raj/">
+    <img src="https://leetcard.jacoblin.cool/ayush1raj?theme=dark&font=Baloo&ext=contest" alt="Ayush Raj LeetCode Stats" />
+  </a>
+</p>
+📅 LeetCode Submission Heatmap
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/ayush1raj?theme=dark&ext=heatmap" alt="LeetCode Activity Heatmap" />
+</p>
 
 ## 📫 Connect With Me
 
